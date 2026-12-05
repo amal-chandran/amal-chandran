@@ -1,10 +1,10 @@
 ### Hi there 👋
 
-*I design and ship scalable, production-grade systems — figure it out and ship it.*
+*I design and ship scalable, production-grade systems - figure it out and ship it.*
 
 Senior Software Engineer with **5+ years** building full-stack products across **edtech, web3, food tech, proptech, SaaS and AI**. I specialize in **serverless backends, GraphQL and Hasura**, and lead teams from system design through delivery.
 
-I'm a problem solver at heart — backend-first, frontend-fluent, and happiest turning a fuzzy requirement into a system that ships and scales.
+I'm a problem solver at heart - backend-first, frontend-fluent, and happiest turning a fuzzy requirement into a system that ships and scales.
 
 **Languages**
 
