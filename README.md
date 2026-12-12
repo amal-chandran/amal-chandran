@@ -9,15 +9,15 @@ I'm a problem solver at heart - backend-first, frontend-fluent, and happiest tur
 **Languages**
 
 <!--START_SECTION:waka-->
-**⏱️ 5,209 hrs tracked** &nbsp;·&nbsp; **45 languages** &nbsp;·&nbsp; **TypeScript-first**
+**⏱️ 5,215 hrs tracked** &nbsp;·&nbsp; **45 languages** &nbsp;·&nbsp; **TypeScript-first**
 
-![TypeScript](https://img.shields.io/badge/TypeScript_(2,276_hrs)-1F2328?style=flat&logo=typescript&logoColor=FF5C35)
+![TypeScript](https://img.shields.io/badge/TypeScript_(2,277_hrs)-1F2328?style=flat&logo=typescript&logoColor=FF5C35)
 ![JavaScript](https://img.shields.io/badge/JavaScript_(460_hrs)-1F2328?style=flat&logo=javascript&logoColor=FF5C35)
 ![sh](https://img.shields.io/badge/sh_(440_hrs)-1F2328?style=flat&logo=gnubash&logoColor=FF5C35)
 ![JSON](https://img.shields.io/badge/JSON_(224_hrs)-1F2328?style=flat&logo=json&logoColor=FF5C35)
 ![YAML](https://img.shields.io/badge/YAML_(219_hrs)-1F2328?style=flat&logo=yaml&logoColor=FF5C35)
-![Markdown](https://img.shields.io/badge/Markdown_(194_hrs)-1F2328?style=flat&logo=markdown&logoColor=FF5C35)
-![Bash](https://img.shields.io/badge/Bash_(82_hrs)-1F2328?style=flat&logo=gnubash&logoColor=FF5C35)
+![Markdown](https://img.shields.io/badge/Markdown_(196_hrs)-1F2328?style=flat&logo=markdown&logoColor=FF5C35)
+![Bash](https://img.shields.io/badge/Bash_(83_hrs)-1F2328?style=flat&logo=gnubash&logoColor=FF5C35)
 ![JSX](https://img.shields.io/badge/JSX_(81_hrs)-1F2328?style=flat&logo=react&logoColor=FF5C35)
 ![HTML](https://img.shields.io/badge/HTML_(55_hrs)-1F2328?style=flat&logo=html5&logoColor=FF5C35)
 ![SQL](https://img.shields.io/badge/SQL_(52_hrs)-1F2328?style=flat)
